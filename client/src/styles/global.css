@@ -1,0 +1,89 @@
+@import "./variables.css";
+
+/* ================= RESET ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ================= BODY ================= */
+
+body {
+  background: linear-gradient(180deg, #0f172a 0%, #0b1220 100%);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Subtle grid texture */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 80px 80px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* ================= LAYOUT ================= */
+
+.container {
+  width: 92%;
+  max-width: 1200px; /* widened for stronger visual presence */
+  margin: 0 auto;
+}
+
+/* Section spacing (tightened rhythm) */
+.section {
+  padding: 80px 0;
+}
+
+.section-sm {
+  padding: 60px 0;
+}
+
+/* ================= TYPOGRAPHY ================= */
+
+h1 {
+  font-size: 54px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 70px 0;
+  }
+
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+}

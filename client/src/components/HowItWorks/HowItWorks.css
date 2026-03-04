@@ -1,0 +1,85 @@
+.how {
+  text-align: center;
+}
+
+.how-title {
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/* CARD */
+.how-card {
+  padding: 34px;
+  border-radius: 20px;
+  text-align: center;
+
+  border: 1px solid rgba(255,255,255,0.08);
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.06),
+    rgba(255,255,255,0.03)
+  );
+
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.45),
+    inset 0 1px 0 rgba(255,255,255,0.04);
+
+  transition: 0.3s ease;
+}
+
+.how-card:hover {
+  transform: translateY(-6px);
+}
+
+/* STEP NUMBER */
+.step-number {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 18px auto;
+
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6c63ff, #00d4ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* TEXT */
+.how-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.how-card p {
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .how-title {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+}

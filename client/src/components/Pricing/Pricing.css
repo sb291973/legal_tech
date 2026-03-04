@@ -1,0 +1,137 @@
+.pricing {
+  text-align: center;
+}
+
+.pricing-title {
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.pricing-card {
+  padding: 40px;
+  border-radius: 22px;
+  text-align: left;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid rgba(255,255,255,0.08);
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.06),
+    rgba(255,255,255,0.03)
+  );
+
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.45),
+    inset 0 1px 0 rgba(255,255,255,0.04);
+
+  transition: 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+}
+
+/* POPULAR CARD */
+.pricing-card.popular {
+  border: 1px solid rgba(0,212,255,0.4);
+  box-shadow:
+    0 30px 80px rgba(0,212,255,0.15);
+  transform: scale(1.03);
+}
+
+.popular-badge {
+  align-self: flex-start;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #6c63ff, #00d4ff);
+}
+
+/* PRICE */
+.price {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 15px 0 25px 0;
+}
+
+.price span {
+  font-size: 16px;
+  font-weight: 400;
+  color: #94a3b8;
+}
+
+/* FEATURES */
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.pricing-card li {
+  margin-bottom: 12px;
+  color: #cbd5e1;
+}
+
+/* BUTTONS */
+.pricing-btn {
+  margin-top: auto; /* aligns all buttons */
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Primary */
+.pricing-btn.primary {
+  background: linear-gradient(135deg, #6c63ff, #00d4ff);
+  color: white;
+}
+
+.pricing-btn.primary:hover {
+  box-shadow: 0 12px 40px rgba(0,212,255,0.3);
+}
+
+/* Secondary */
+.pricing-btn.secondary {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+}
+
+.pricing-btn.secondary:hover {
+  border-color: #00d4ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-card.popular {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-title {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+}

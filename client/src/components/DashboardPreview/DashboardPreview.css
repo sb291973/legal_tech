@@ -1,0 +1,121 @@
+.dashboard {
+  text-align: center;
+  position: relative;
+}
+
+/* Subtle glow separator between hero and preview */
+.dashboard::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 200px;
+  background: radial-gradient(
+    circle,
+    rgba(108,99,255,0.08),
+    transparent 70%
+  );
+  z-index: -1;
+}
+
+/* Section title */
+.section-title {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+/* ================= MAIN CARD ================= */
+
+.dashboard-card {
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.06),
+    rgba(255,255,255,0.03)
+  );
+  padding: 48px;
+  backdrop-filter: blur(14px);
+  box-shadow:
+    0 35px 100px rgba(0,0,0,0.55),
+    inset 0 1px 0 rgba(255,255,255,0.04);
+  transition: 0.3s ease;
+}
+
+/* Header dots */
+.dashboard-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+/* ================= BODY GRID ================= */
+
+.dashboard-body {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 28px;
+}
+
+/* Left placeholder blocks */
+.block {
+  height: 60px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  margin-bottom: 18px;
+}
+
+/* Chart panel */
+.chart {
+  height: 160px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6c63ff, #00d4ff);
+  box-shadow: 0 10px 40px rgba(0,212,255,0.25);
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.chart::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(255,255,255,0.15),
+    transparent 40%
+  );
+  opacity: 0.4;
+}
+
+/* Table panel */
+.table {
+  height: 110px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.08);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .dashboard-body {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-card {
+    padding: 32px;
+  }
+}

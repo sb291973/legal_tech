@@ -1,0 +1,74 @@
+/* ================= CTA ================= */
+
+.cta {
+  text-align: center;
+}
+
+.cta-box {
+  padding: 70px 40px;
+  border-radius: 26px;
+
+  background: linear-gradient(135deg, #6c63ff, #00d4ff);
+
+  box-shadow: 0 35px 100px rgba(0, 212, 255, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+/* Heading */
+.cta-box h2 {
+  font-size: 34px;
+  font-weight: 600;
+  max-width: 800px;
+  color: white;
+}
+
+/* Button */
+.cta-button {
+  padding: 16px 38px;
+  border-radius: 12px;
+  border: none;
+
+  background: white;
+  color: #0f172a;
+
+  font-weight: 600;
+  font-size: 16px;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  margin-top: 70px;
+  padding: 30px 0;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .cta-box {
+    padding: 50px 25px;
+  }
+
+  .cta-box h2 {
+    font-size: 26px;
+  }
+}
